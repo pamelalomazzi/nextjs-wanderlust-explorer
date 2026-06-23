@@ -34,3 +34,32 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+
+
+
+## Design References
+
+En esta seccion voy a dejar capturas de las interfaces que use como referencia para crear el proyecto.
+
+### Referencia 1
+
+- Pinterest
+- URL: https://es.pinterest.com/
+- Nota: Para este proyecto tomé especialmente la organización en cuadrícula, el protagonismo de las imágenes y la experiencia de navegación centrada en la exploración.
+
+### Referencia 2
+
+- Spotify
+- URL:https://open.spotify.com/intl-es
+- Nota: De Spotify adopté la idea de una barra de búsqueda siempre visible, filtros fáciles de usar y una jerarquía visual que ayuda a encontrar contenido rápidamente.
+
+### Referencia 3
+
+- Airbnb
+- URL: https://es-l.airbnb.com/
+- Nota: Tomé como referencia su estética moderna y enfocada en brindar una experiencia agradable y simple para el usuario.
+
+
+
