@@ -1,64 +1,49 @@
-import Image from "next/image";
+import Link from "next/link";
 
-export default function Home() {
+import { Navbar } from "@/components/layout/navbar";
+
+export default function HomePage() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+    <div className="flex min-h-screen flex-col bg-[#f6f7f5]">
+      <Navbar />
+
+      <main className="mx-auto flex w-full max-w-7xl flex-1 items-center px-4 py-8 sm:px-6 sm:py-10 lg:px-10 lg:py-14">
+        <section
+          className="relative w-full overflow-hidden rounded-3xl border border-white/40 shadow-[0_30px_100px_-35px_rgba(15,23,42,0.5)]"
+          style={{
+            backgroundImage:
+              "url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=80')",
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+          }}
+        >
+          <div className="absolute inset-0 bg-gradient-to-r from-black/65 via-black/45 to-black/30" />
+
+          <div className="relative z-10 mx-auto max-w-3xl px-6 py-20 sm:px-10 sm:py-24 lg:ml-0 lg:px-14 lg:py-28">
+            <p className="inline-flex rounded-full border border-white/30 bg-white/15 px-4 py-1 text-xs font-medium tracking-[0.18em] text-white/90 uppercase backdrop-blur-sm">
+              Wanderlust Explorer
+            </p>
+
+            <h1 className="mt-6 text-3xl font-semibold leading-tight text-white sm:text-5xl sm:leading-tight lg:text-6xl lg:leading-[1.05]">
+              Discover unforgettable experiences around the world
+            </h1>
+
+            <p className="mt-5 max-w-2xl text-sm leading-relaxed text-white/85 sm:text-lg sm:leading-relaxed">
+              Curated adventures, local gems, and premium travel moments designed
+              for explorers who value comfort, discovery, and unforgettable
+              memories.
+            </p>
+
+            <div className="mt-9">
+              <Link
+                href="/experiences"
+                className="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-stone-900 transition hover:bg-stone-100 sm:px-7 sm:py-3.5 sm:text-base"
+              >
+                Explore Experiences
+              </Link>
+            </div>
+          </div>
+        </section>
       </main>
     </div>
   );
