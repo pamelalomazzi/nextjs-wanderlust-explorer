@@ -224,7 +224,7 @@ export default function FavoritesPage() {
             favoriteIds={favoriteIds}
             onToggleFavorite={toggleFavorite}
           />
-        )
+        )}
       </main>
     </div>
   );
