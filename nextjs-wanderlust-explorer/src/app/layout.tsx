@@ -15,6 +15,12 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Wanderlust Explorer",
   description: "Travel discovery platform",
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/wanderlust-mark.svg", type: "image/svg+xml" },
+    ],
+  },
 };
 
 export default function RootLayout({

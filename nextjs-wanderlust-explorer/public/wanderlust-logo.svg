@@ -1,0 +1,13 @@
+<svg width="360" height="96" viewBox="0 0 360 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wanderlustGradientWordmark" x1="16" y1="16" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0E7C86"/>
+      <stop offset="1" stop-color="#FF7A59"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="64" height="64" rx="20" fill="url(#wanderlustGradientWordmark)"/>
+  <path d="M48 29.5 54.4 44.2 69.1 50.6 54.4 57 48 71.7 41.6 57 26.9 50.6 41.6 44.2 48 29.5Z" fill="white" fill-opacity="0.96"/>
+  <circle cx="48" cy="50.6" r="5.4" fill="#0E7C86" fill-opacity="0.95"/>
+  <text x="96" y="52" fill="#14171A" font-size="34" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Wanderlust</text>
+  <text x="98" y="74" fill="#0E7C86" font-size="14" font-family="Segoe UI, Arial, sans-serif" font-weight="700" letter-spacing="2">EXPLORER</text>
+</svg>

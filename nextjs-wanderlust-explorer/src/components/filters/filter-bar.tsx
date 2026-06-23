@@ -21,7 +21,7 @@ export function FilterBar({
           onClick={() => onCategoryChange?.("all")}
           className={`rounded-full border px-4 py-2 text-sm font-medium transition ${
             activeCategoryId === "all"
-              ? "border-stone-900 bg-stone-900 text-white"
+              ? "border-transparent brand-gradient-bg text-white"
               : "border-stone-200 bg-white text-stone-700 hover:bg-stone-100"
           }`}
         >
@@ -35,7 +35,7 @@ export function FilterBar({
             onClick={() => onCategoryChange?.(category.id)}
             className={`rounded-full border px-4 py-2 text-sm font-medium transition ${
               activeCategoryId === category.id
-                ? "border-stone-900 bg-stone-900 text-white"
+                ? "border-transparent brand-gradient-bg text-white"
                 : "border-stone-200 bg-white text-stone-700 hover:bg-stone-100"
             }`}
           >

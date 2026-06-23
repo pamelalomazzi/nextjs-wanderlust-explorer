@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 
+import { WanderlustLogo } from "@/components/brand/wanderlust-logo";
 import { SearchBar } from "@/components/search/search-bar";
 
 const navItems = [
@@ -13,10 +14,10 @@ const navItems = [
 
 export function Navbar() {
   return (
-    <header className="sticky top-0 z-20 border-b border-stone-200 bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-20 border-b border-stone-200/80 bg-white/90 backdrop-blur-lg">
       <div className="mx-auto flex w-full max-w-7xl items-center gap-3 px-4 py-3 sm:px-6 lg:px-10">
-        <Link href="/" className="text-lg font-semibold text-stone-900">
-          Wanderlust Explorer
+        <Link href="/" className="flex items-center gap-2.5">
+          <WanderlustLogo className="flex items-center gap-2.5" />
         </Link>
 
         <div className="hidden min-w-0 flex-1 md:block">
@@ -28,7 +29,7 @@ export function Navbar() {
             <Link
               key={item.href}
               href={item.href}
-              className="rounded-full px-3 py-1.5 text-sm font-medium text-stone-700 hover:bg-stone-100"
+              className="rounded-full px-3 py-1.5 text-sm font-medium text-stone-700 transition hover:bg-teal-50 hover:text-teal-800"
             >
               {item.label}
             </Link>

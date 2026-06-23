@@ -32,7 +32,7 @@ export default function ExperiencesPage() {
 
       <main className="mx-auto flex w-full max-w-7xl flex-1 flex-col gap-6 px-4 py-6 sm:px-6 lg:px-10">
         <section className="rounded-3xl border border-stone-200 bg-white p-5 shadow-sm sm:p-6">
-          <h1 className="text-2xl font-semibold text-stone-900 sm:text-3xl">
+          <h1 className="brand-gradient-text text-2xl font-semibold sm:text-3xl">
             Explore Experiences
           </h1>
           <p className="mt-2 max-w-3xl text-sm text-stone-600 sm:text-base">

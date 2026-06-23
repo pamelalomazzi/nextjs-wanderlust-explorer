@@ -37,7 +37,7 @@ export default function HomePage() {
             <div className="mt-9">
               <Link
                 href="/experiences"
-                className="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-stone-900 transition hover:bg-stone-100 sm:px-7 sm:py-3.5 sm:text-base"
+                className="brand-gradient-bg inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold text-white shadow-[0_10px_24px_-12px_rgba(14,124,134,0.9)] transition hover:brightness-105 sm:px-7 sm:py-3.5 sm:text-base"
               >
                 Explore Experiences
               </Link>

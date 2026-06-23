@@ -96,7 +96,7 @@ export default function FavoritesPage() {
               <p className="text-xs font-medium tracking-[0.18em] text-stone-500 uppercase">
                 Favorites Hub
               </p>
-              <h1 className="mt-1 text-2xl font-semibold text-stone-900 sm:text-3xl">
+              <h1 className="brand-gradient-text mt-1 text-2xl font-semibold sm:text-3xl">
                 Your saved experiences
               </h1>
               <p className="mt-2 text-sm text-stone-600">
@@ -107,7 +107,7 @@ export default function FavoritesPage() {
 
             <Link
               href="/experiences"
-              className="inline-flex items-center justify-center rounded-full bg-stone-900 px-4 py-2 text-sm font-semibold text-white hover:bg-stone-800"
+              className="brand-gradient-bg inline-flex items-center justify-center rounded-full px-4 py-2 text-sm font-semibold text-white shadow-[0_10px_24px_-14px_rgba(14,124,134,0.9)] hover:brightness-105"
             >
               Explore more
             </Link>
@@ -176,7 +176,7 @@ export default function FavoritesPage() {
               onClick={() => setActiveCategoryId("all")}
               className={`rounded-full border px-3 py-1.5 text-xs font-semibold transition ${
                 activeCategoryId === "all"
-                  ? "border-stone-900 bg-stone-900 text-white"
+                  ? "border-transparent brand-gradient-bg text-white"
                   : "border-stone-200 bg-stone-50 text-stone-700 hover:bg-stone-100"
               }`}
             >
@@ -189,7 +189,7 @@ export default function FavoritesPage() {
                 onClick={() => setActiveCategoryId(category.id)}
                 className={`rounded-full border px-3 py-1.5 text-xs font-semibold transition ${
                   activeCategoryId === category.id
-                    ? "border-stone-900 bg-stone-900 text-white"
+                    ? "border-transparent brand-gradient-bg text-white"
                     : "border-stone-200 bg-stone-50 text-stone-700 hover:bg-stone-100"
                 }`}
               >
@@ -213,7 +213,7 @@ export default function FavoritesPage() {
             </p>
             <Link
               href="/experiences"
-              className="mt-5 inline-flex rounded-full bg-teal-700 px-4 py-2 text-sm font-semibold text-white hover:bg-teal-800"
+              className="brand-gradient-bg mt-5 inline-flex rounded-full px-4 py-2 text-sm font-semibold text-white shadow-[0_10px_24px_-14px_rgba(14,124,134,0.9)] hover:brightness-105"
             >
               Discover experiences
             </Link>

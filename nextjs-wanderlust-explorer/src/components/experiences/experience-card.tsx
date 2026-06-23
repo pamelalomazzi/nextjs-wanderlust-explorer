@@ -25,7 +25,7 @@ export function ExperienceCard({
           className="h-full w-full object-cover"
           loading="lazy"
         />
-        <div className="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-stone-800 backdrop-blur-sm">
+        <div className="absolute left-3 top-3 rounded-full border border-white/30 bg-gradient-to-r from-teal-600/90 to-orange-500/90 px-3 py-1 text-xs font-semibold text-white backdrop-blur-sm">
           {categoryLabel}
         </div>
       </div>
@@ -50,7 +50,7 @@ export function ExperienceCard({
       <div className="px-4 pb-4 -mt-1">
         <Link
           href={`/experience/${experience.id}`}
-          className="text-sm font-medium text-teal-700 hover:text-teal-800"
+          className="brand-gradient-text text-sm font-semibold"
         >
           View details
         </Link>

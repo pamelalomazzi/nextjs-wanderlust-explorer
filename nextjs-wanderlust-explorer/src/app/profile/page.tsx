@@ -89,7 +89,7 @@ export default function ProfilePage() {
                 <p className="text-xs font-medium tracking-[0.18em] text-stone-500 uppercase">
                   Wanderlust Profile
                 </p>
-                <h1 className="mt-1 text-2xl font-semibold text-stone-900 sm:text-3xl">
+                <h1 className="brand-gradient-text mt-1 text-2xl font-semibold sm:text-3xl">
                   Pamela Lomazzi
                 </h1>
                 <p className="mt-1 text-sm text-stone-600">
@@ -107,7 +107,7 @@ export default function ProfilePage() {
               </button>
               <button
                 type="button"
-                className="rounded-full bg-stone-900 px-4 py-2 text-sm font-medium text-white hover:bg-stone-800"
+                className="brand-gradient-bg rounded-full px-4 py-2 text-sm font-medium text-white shadow-[0_10px_24px_-14px_rgba(14,124,134,0.9)] hover:brightness-105"
               >
                 Edit profile
               </button>
@@ -206,7 +206,7 @@ export default function ProfilePage() {
               </p>
               <button
                 type="button"
-                className="mt-3 rounded-full bg-teal-700 px-3.5 py-2 text-xs font-semibold text-white hover:bg-teal-800"
+                className="brand-gradient-bg mt-3 rounded-full px-3.5 py-2 text-xs font-semibold text-white shadow-[0_10px_24px_-14px_rgba(14,124,134,0.9)] hover:brightness-105"
               >
                 Refresh suggestions
               </button>
